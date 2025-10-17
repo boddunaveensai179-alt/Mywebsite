@@ -1,0 +1,69 @@
+<html>
+    <head>
+    <title>My Basic Website</title>
+    <link rel="icon" type="image/x-icon" href="images/logo.png"/>
+    <link rel="stylesheet" href="index.css"/>
+    
+
+    
+    </head>
+    <body>
+        <header>
+            <div>
+          <label>My website</label>
+          <span>welcome to my website</span>
+         </div>
+         <nav>
+             <ul>
+                <li><a onclick="navigateSection('s1')">Home</a></li>
+                <li><a onclick="navigateSection('s2')">About</a></li>
+                <li><a onclick="navigateSection('s3')">Services</a></li>
+                <li><a onclick="navigateSection('s4')">Contact</a></li>
+             </ul>
+         </nav>
+
+        </header>
+        <section id="s1">
+            <div>
+               <h1>Home page</h1> 
+               <p>This is basic design built by HTML,CSS.It includes header,section and footer you can use this website for template   </p>
+            </div>
+            
+        </section>
+         <section id="s2">
+            <div>
+               <h1>About page</h1> 
+
+            </div>
+            
+        </section>
+        <section id="s3">
+            <div>
+               <h1>services page</h1> 
+
+            </div>
+            
+        </section>
+        <section id="s4">
+            <div>
+               <h1>contact page</h1> 
+
+            </div>
+            
+        </section>
+        
+        
+        <footer>Copyright @ 2025,All rights reserved.</footer>
+    </body>
+    <script>
+        function navigateSection(id)
+            {
+               //alert(id);
+               document.getElementById(id).scrollIntoView({behaviour:'smooth'});
+
+        
+            }
+
+
+    </script>
+</html>
